@@ -173,8 +173,6 @@ This project is licensed under the MIT License.
 
 **Arnav Maheshwari**
 
-* Software Engineer
-
 ## Acknowledgements
 
 * [React](https://reactjs.org/)
