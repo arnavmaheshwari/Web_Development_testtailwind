@@ -180,7 +180,3 @@ This project is licensed under the MIT License.
 * [React](https://reactjs.org/)
 * [Tailwind CSS](https://tailwindcss.com/)
 * [Create React App](https://www.google.com/search?q=https://create-react-app.dev/)
-
-```
-
-```
